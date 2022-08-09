@@ -9,50 +9,6 @@ MochaScript is a simple, dynamically typed, very basic language that doesn't rea
 ### Note about semicolons
 In MochaScript, semicolons are required as line endings, but in the interactive MochaScript shell, they are automatically added if you forgot them. So all of the examples below will still work, if you run them in the interactive MochaScript shell (represented by the `>>>`).
 
-## 1: Basic Math + Numbers
-
-### Disclaimer
-In MochaScript, numbers are represented as floats. There is no native integer type, but it's not a big deal. In the interactive REPL, whole numbers' `repr()` method chops off the '.0' at the end for a nicer string representation.
-
-### Basic Math
-MochaScript's mathematical expressions look just like any others. Here are the math operators:
-
-- `+`: Addition
-- `-`: Subtraction
-- `*`: Multiplication
-- `/`: Division
-- `%`: Modulus
-
-Currently, MochaScript doesn't have an exponentiation operator, but if I add it it will most likely be `**`, similar to Python and other languages. Here are some examples of MochaScript's math:
-
-```py
->>> 1 + 1
-2
->>> 4 - 3
-1
->>> 9 * 10
-90
->>> 5 / 2
-2.5
->>> 6 % 3
-0
-```
-
-### String concatenation
-MochaScript supports string concatenation- strings, like in JavaScript, can be added to any other value. However, this must be done with the string on the left, as that will call the string's `add` method.
-
-```py
->>> "Hello " + "world!"
-"Hello, world!"
->>> "My favorite number is " + 4
-"My favorite number is 4"
-```
-More complex operations are allowed, such as `2 + (3 * (10 - 9))`, which evaluates to 5. MochaScript follows the order of operations, so to execute the addition first in `2 + 3 * 5`, you must put parentheses around the `2 + 3`.
-
-## 2: Strings
-
-In MochaScript, strings are very simple objects. You don't have to worry about encodings or memory allocation- they're just as simple as numbers. A string is created like `"this"`. Only double quotes are allowed.
-
 ## 3: Variables + constants
 
 MochaScript's variables are no different than Python's, and they are defined in just the same way. No `var` keywords, no type-casting, no declaration _then_ definition- variables in MochaScript can be used as simply as this:
