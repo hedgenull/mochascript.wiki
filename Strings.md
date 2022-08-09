@@ -2,7 +2,7 @@
 
 Strings are a very basic data type in MochaScript. They are created as text wrapped in double quotes (`"`) and have a number of useful operations.
 
-## String concatenation
+### String concatenation
 Strings can be added, or concatenated, to each other and any other data type with the plus operator. This allows for dynamic formatting of strings with other values. For example:
 
 ```py
