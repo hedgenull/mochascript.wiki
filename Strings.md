@@ -26,7 +26,7 @@ Currently, MochaScript supports very basic string formatting. This is done using
 ```
 
 ### String subtraction
-In most programming languages, the minus operator (`-`) has no use on strings. However, in MochaScript, strings can be subtracted with any other values, which removes all occurrences of the second value from the first, which must be a string.
+In most programming languages, the minus operator (`-`) has no use on strings. However, in MochaScript, strings can be subtracted with any other values. String subtraction removes all occurrences of the second value from the first, which, of course, must be a string.
 
 ```py
 >>> "Hello there!" - " there"
