@@ -38,23 +38,7 @@ Currently, MochaScript doesn't have an exponentiation operator, but if I add it 
 0
 ```
 
-More complex operations are allowed, such as `2 + (3 * (10 - 9))`, which evaluates to 5. MochaScript follows the order of operations, so to execute the addition first in `2 + 3 * 5`, you must put parentheses around the `2 + 3`.
 
-
-## 2: Strings
-
-In MochaScript, strings are very simple objects. You don't have to worry about encodings or memory allocation- they're just as simple as numbers. A string is created like `"this"`. Double quotes and single quotes are both allowed. However, it's worth noting that escaped quotes are not supported in MochaScript, so if you want to use an apostrophe inside your string, you must instantiate the string with double quotes. This is like many other programming languages.
-
-### String formatting
-Currently, MochaScript supports very basic string formatting. This is done using the modulo operator (`%`) and curly brackets (`{}`) inside a string. Modding a string _s_ with a value _v_ replaces any occurrences of `{}` in _s_ with the `repr()` of _v_. Here's an example:
-
-```py
->>> "Hello, {}!" % "world"
-"Hello, world!"
-
->>> "2 plus 3 is: {}" % (2 + 3)
-"2 plus 3 is: 5"
-```
 
 ### String concatenation
 MochaScript supports string concatenation- strings, like in JavaScript, can be added to any other value. However, this must be done with the string on the left, as that will call the string's `add` method.
@@ -65,24 +49,12 @@ MochaScript supports string concatenation- strings, like in JavaScript, can be a
 >>> "My favorite number is " + 4
 "My favorite number is 4"
 ```
-
-### String subtraction
-In most programming languages, the minus operator (`-`) has no use on strings. However, in MochaScript, two strings can be subtracted, which removes all occurrences of the second string from the first.
-
-```py
->>> "Hello there!" - " there"
-"Hello!"
-```
+More complex operations are allowed, such as `2 + (3 * (10 - 9))`, which evaluates to 5. MochaScript follows the order of operations, so to execute the addition first in `2 + 3 * 5`, you must put parentheses around the `2 + 3`.
 
 
-### String multiplication
-Like in Python, strings can be multiplied with numbers. Here's an example:
+## 2: Strings
 
-```py
->>> "Hello" * 3
-"HelloHelloHello"
-```
-
+In MochaScript, strings are very simple objects. You don't have to worry about encodings or memory allocation- they're just as simple as numbers. A string is created like `"this"`. Double quotes and single quotes are both allowed. However, it's worth noting that escaped quotes are not supported in MochaScript, so if you want to use an apostrophe inside your string, you must instantiate the string with double quotes. This is like many other programming languages.
 
 ## 3: Variables + constants
 
