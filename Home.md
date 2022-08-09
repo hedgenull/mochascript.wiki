@@ -11,10 +11,10 @@ In MochaScript, semicolons are required as line endings, but in the interactive 
 
 ## 1: Basic Math + Numbers
 
-### Disclaimer:
+### Disclaimer
 In MochaScript, numbers are represented as floats. There is no native integer type, but it's not a big deal. In the interactive REPL, whole numbers' `repr()` method chops off the '.0' at the end for a nicer string representation.
 
-### Basic Math:
+### Basic Math
 MochaScript's mathematical expressions look just like any others. Here are the math operators:
 
 - `+`: Addition
@@ -38,8 +38,6 @@ Currently, MochaScript doesn't have an exponentiation operator, but if I add it 
 0
 ```
 
-
-
 ### String concatenation
 MochaScript supports string concatenation- strings, like in JavaScript, can be added to any other value. However, this must be done with the string on the left, as that will call the string's `add` method.
 
@@ -51,10 +49,9 @@ MochaScript supports string concatenation- strings, like in JavaScript, can be a
 ```
 More complex operations are allowed, such as `2 + (3 * (10 - 9))`, which evaluates to 5. MochaScript follows the order of operations, so to execute the addition first in `2 + 3 * 5`, you must put parentheses around the `2 + 3`.
 
-
 ## 2: Strings
 
-In MochaScript, strings are very simple objects. You don't have to worry about encodings or memory allocation- they're just as simple as numbers. A string is created like `"this"`. Double quotes and single quotes are both allowed. However, it's worth noting that escaped quotes are not supported in MochaScript, so if you want to use an apostrophe inside your string, you must instantiate the string with double quotes. This is like many other programming languages.
+In MochaScript, strings are very simple objects. You don't have to worry about encodings or memory allocation- they're just as simple as numbers. A string is created like `"this"`. Only double quotes are allowed.
 
 ## 3: Variables + constants
 
@@ -108,45 +105,7 @@ The `say` keyword is the print function of MochaScript: it prints the value give
 4
 ```
 
-## 5: Arrays
-
-MochaScript's arrays are similar to lists in Python or arrays in Ruby. They are defined using the same `[..., ..., ...]` syntax and can contain any number of elements, and any types. Individual elements of arrays are 0-indexed and accessed with the modulo operator. For example:
-
-```py
->>> my_array = [1, 2, 3, 4, 5]
-[1, 2, 3, 4, 5]
->>> my_array % 0
-1
->>> my_array % 3
-4
->>> my_array % -1
-5
-```
-
-### Appending values
-Values can be appended to arrays with the addition operator.
-
-```py
->>> [1, 2, 3] + 4
-[1, 2, 3, 4]
-```
-
-### Multiplying arrays
-Arrays can be multiplied with numbers like so:
-
-```py
->>> [1, 2, 3] * 3
-[1, 2, 3, 1, 2, 3, 1, 2, 3]
-```
-### Reversing arrays
-Negating arrays using the unary minus operator (`-`) reverses their elements.
-
-```py
->>> -["a", "b", 3]
-[3, "b", "a"]
-```
-
-## 6: Booleans and if-expressions
+## 5: Booleans and if-expressions
 
 Booleans- `true` and `false`- are a simple data type in MochaScript. They are _not_ related to numbers, so math can't be used directly on booleans. The main use of booleans is in if-expressions, MochaScript's only control flow so far. If-expressions have the structure `([true_expr] if [condition] else [false_expr])`. For example:
 
@@ -183,11 +142,11 @@ There is no `elif` or `else if` keyword/construct in MochaScript, but it can be 
 >>> b = (2 if a < 5 else (3 if a == 5 else 4))
 ```
 
-## 7: A quick note on `null`
+## A quick note on `null`
 
 The `null` value in MochaScript is equivalent to `None` in Python, `void` in C/C++, and `nil` in Ruby. It's a falsy value and doesn't have much use, but it exists nonetheless.
 
-## 8: The `exit` keyword
+## The `exit` keyword
 
 The `exit` keyword simply aborts the program with the given message- it prints and then exits.
 
