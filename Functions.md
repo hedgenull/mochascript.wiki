@@ -16,16 +16,3 @@ Functions can be called with the classic parentheses syntax:
 >>> square(5)
 25
 ```
-
-### A note on closures:
-Closures do not work yet in MochaScript. I'm trying to implement them.
-This code will not work:
-```py
->>> create_add_func = fn (x) -> (fn (y) -> (x + y))
-<function object>
->>> add_three = create_add_func(3)
-<function object>
->>> add_three(2) # Errors
-[ERROR] Undefined variable 'x'
-```
-The reason has something to do with how arguments are passed into the function. I'm not quite sure what's wrong, but I'll look into it.
