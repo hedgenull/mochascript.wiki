@@ -13,6 +13,7 @@ MochaScript supports for-loops, like many other languages. For-loops can iterate
 4
 5
 5
+>>>
 ```
 The extra `5` at the end is the return value of the for-loop.
 
