@@ -38,3 +38,11 @@ Negating arrays using the unary minus operator (`-`) reverses their elements.
 >>> -["a", "b", 3]
 [3, "b", "a"]
 ```
+
+### Ranges: A quick way to create sequences
+Ranges are quick and readable array constructors, defined using the `expr to expr` syntax. For example:
+
+```py
+>>> 1 to 5
+[1, 2, 3, 4, 5]
+```
