@@ -1,0 +1,37 @@
+### Booleans
+
+Booleans- `true` and `false`- are a simple data type in MochaScript. They are _not_ subclasses of numbers, so math can't be used directly on them. The main use of booleans is in if-expressions. If-expressions have two different forms. The first looks like this:
+
+```py
+(say 5; if 3 > 2 else say 10;);
+```
+
+The if-expression returns the value that its condition evaluates to.
+
+The other variant functions exactly the same, but looks more traditional:
+
+```py
+if 3 > 2 (
+    say 5;
+) else (
+    say 10;
+);
+```
+Note that else-blocks are always necessary. Also note that there is no `elif` or `else if` keyword/construct in MochaScript, but it can be simulated with multiple if-expressions.
+
+### Comparison/logical operators
+`==`: Equality operator.
+
+`!=`: Negated equality operator (not-equal).
+
+`&&`: And operator.
+
+`||`: Or operator.
+
+`>`: Greater-than operator.
+
+`<`: Less-than operator.
+
+`>=`: Greater-than or equal to operator.
+
+`<=`: Less-than or equal to operator.
