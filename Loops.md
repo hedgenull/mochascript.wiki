@@ -1,20 +1,23 @@
 ## For-loops in MochaScript
 
-MochaScript supports for-loops, like many other languages. For-loops can iterate through a list of items and operate on them. Here's the for-loop syntax: `(actions for item in array)`.
+MochaScript supports for-loops, like many other languages. For-loops can iterate through a list of items and operate on them. There are two different for-loop syntaxes. The first is more traditional:
 
-### Iterating through an array
 ```py
->>> my_array = [1, 2, 3, 4, 5]
-[1, 2, 3, 4, 5]
->>> ((say x) for x in my_array)
-1
-2
-3
-4
-5
-5
->>>
+list = [1, 2, 3, 4, 5];
+
+for number in list (
+    say number;
+);
 ```
-The extra `5` at the end is the return value of the for-loop.
 
+The semicolon on the `say number;` line is unnecessary when that's the only thing in the loop, but for multi-line blocks you'll need them.
 
+The second loop syntax is more concise and looks similar to Python's comprehensions (a feature that I intend to add to MochaScript):
+
+```py
+list = [1, 2, 3, 4, 5];
+
+(say number; for number in list);
+```
+
+Again, the semicolon on the `say number;` is not needed with single expressions, but you can have it if you want. Multi-line expressions are supported with both variants.
