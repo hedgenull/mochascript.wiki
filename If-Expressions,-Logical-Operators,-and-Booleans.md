@@ -1,6 +1,8 @@
 ### Booleans
+Booleans- `true` and `false`- are a simple data type in MochaScript. They are _not_ subclasses of numbers, so math can't be used directly on them. The main use of booleans is in if-expressions. 
 
-Booleans- `true` and `false`- are a simple data type in MochaScript. They are _not_ subclasses of numbers, so math can't be used directly on them. The main use of booleans is in if-expressions. If-expressions have two different forms. The first looks like this:
+### If-expressions
+If-expressions, the ubiquitous control flow construct, have two different forms in MochaScript. The first looks like this:
 
 ```py
 (say 5; if 3 > 2 else say 10;);
