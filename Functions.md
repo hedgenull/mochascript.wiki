@@ -5,14 +5,17 @@ MochaScript has basic support for functions. Functions in MochaScript are first-
 Functions can be defined like this:
 ```py
 >>> my_function = fn (arg1, arg2) -> ("code here")
-<function object>
+<anonymous function object>
+>>> sum = fn sum (n1, n2) -> (n1 + n2)
+<function sum>
 ```
+The `sum` in the `function sum` defines a name for the function. It's not necessary, as shown by the `my_function` function, but it does give more detail in its string representation and I'd recommend giving functions proper names.
 
 ### Calling functions
 Functions can be called with the classic parentheses syntax:
 ```py
->>> square = fn (x) -> (x * x)
-<function object>
+>>> square = fn square (x) -> (x * x)
+<function square>
 >>> square(5)
 25
 ```
