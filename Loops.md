@@ -1,4 +1,4 @@
-## For-loops in MochaScript
+## For-loops
 
 MochaScript supports for-loops, like many other languages. For-loops can iterate through a list of items and operate on them. There are two different for-loop syntaxes. The first is more traditional:
 
