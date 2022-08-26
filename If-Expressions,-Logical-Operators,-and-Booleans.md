@@ -7,10 +7,7 @@ If-expressions, the ubiquitous control flow construct, have two different forms 
 ```py
 (say 5; if 3 > 2 else say 10;);
 ```
-
-The if-expression returns the value of whichever block gets executed.
-
-The other variant functions exactly the same, but looks more traditional:
+In if-expressions, the semicolons are not necessary for single expressions. If-expressions return the value of whichever block- the true- or false-block- gets executed. The other variant functions exactly the same, but looks more traditional:
 
 ```py
 if 3 > 2 (
