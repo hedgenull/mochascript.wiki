@@ -38,9 +38,17 @@ Negating arrays using the unary minus operator (`-`) reverses their elements.
 >>> -["a", "b", 3]
 [3, "b", "a"]
 ```
+### The `in` operator
+You can check if something is in an array with the `in` operator.
+```py
+>>> 2 in [1, 2, 3]
+true
+>>> 4 in ["a", "b", "c"]
+false
+```
 
 ## Ranges: A quick way to create sequences
-Ranges are quick and readable array constructors, defined using the `expr to expr` syntax. For example:
+Ranges are quick and readable array constructors, defined using the `... to ...` syntax. For example:
 
 ```py
 >>> 1 to 5
