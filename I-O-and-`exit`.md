@@ -1,7 +1,7 @@
 `say`, `ask`, and `exit` are three keywords in MochaScript. They're all very basic, so I'm going over them in one article.
 
 ### `say`
-The `say` keyword simply prints out a given value, and then returns that same value. It's not very useful in the REPL, because returned values will already be printed out. For example:
+The `say` keyword simply outputs a given value, and then returns that same value. It's not very useful in the REPL, because returned values will already be printed out. For example:
 ```py
 >>> x = 4
 4
@@ -14,7 +14,7 @@ The `say` keyword simply prints out a given value, and then returns that same va
 ```
 
 ### `ask`
-The `ask` keyword reads a string from standard input. It's used like this:
+The `ask` keyword is MochaScript's input keyword. reads a string from standard input. It's used like this:
 ```py
 >>> name = ask "What's your name? "
 What's your name? bob # <--- here, the 'bob' is what we input
