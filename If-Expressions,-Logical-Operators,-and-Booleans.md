@@ -8,7 +8,7 @@ If-expressions, the ubiquitous control flow construct, have two different forms 
 (say 5; if 3 > 2 else say 10;);
 ```
 
-The if-expression returns the value that its condition evaluates to.
+The if-expression returns the value of whichever block gets executed.
 
 The other variant functions exactly the same, but looks more traditional:
 
