@@ -24,6 +24,17 @@ Values can be appended to arrays with the addition operator.
 [1, 2, 3, 4]
 ```
 
+### Removing values
+Values can be removed from arrays with the subtraction operator.
+
+```py
+>>> [1, "a", 2, "b"] - 2
+[1, "a", "b"]
+>>> [1, 2, 3, 4] - 5
+[1, 2, 3, 4]
+```
+As you can see, trying to remove values not in the array does nothing.
+
 ### Multiplying arrays
 Arrays can be multiplied with numbers like so:
 
