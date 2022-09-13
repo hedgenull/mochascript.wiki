@@ -1,6 +1,6 @@
 ## For-loops
 
-MochaScript supports for-loops, like many other languages. For-loops can iterate through a list of items and operate on them. There are two different for-loop syntaxes. The first is more traditional:
+MochaScript supports for-loops, like many other languages. For-loops can iterate through a list of items and operate on them. There are two different for-loop variants. The first is more traditional:
 
 ```py
 list = [1, 2, 3, 4, 5];
@@ -21,3 +21,18 @@ list = [1, 2, 3, 4, 5];
 ```
 
 Again, the semicolon on the `say number;` is not needed with single expressions, but you can have it if you want. Multi-line expressions are supported with both variants.
+
+## While-loops
+
+The other kind of loop in MochaScript is a while loop. The while loop also has two forms, as shown below:
+
+```py
+# First form
+while "condition" (
+    say "Doing something...";
+);
+
+# Second form
+(say "Doing something" while "condition")
+```
+MochaScript's value truthiness follows the same rules as Python's. The empty string, empty array, zero, and `false` are the only values that are not truthy.
