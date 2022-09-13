@@ -9,7 +9,7 @@ The `say` keyword simply outputs a given value, and then returns that same value
 4 # <--- outputs 4, and then...
 4 # <--- returns 4.
 >>> y = say "Hello!"
-"Hello!" # Again, it prints out the value,
+Hello! # Again, it prints out the value,
 "Hello!" # And then returns it.
 ```
 
@@ -18,9 +18,9 @@ The `ask` keyword is MochaScript's input keyword. reads a string from standard i
 ```py
 >>> name = ask "What's your name? "
 What's your name? bob # <--- here, the 'bob' is what we input
-bob                   # <--- ask returns the string 'bob'
+"bob"                   # <--- ask returns the string 'bob'
 >>> name
-bob
+"bob"
 ```
 
 ### `exit`
