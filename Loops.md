@@ -35,4 +35,16 @@ while "condition" (
 # Second form
 (say "Doing something" while "condition")
 ```
-MochaScript's value truthiness follows the same rules as Python's. The empty string, empty array, zero, and `false` are the only values that are not truthy.
+MochaScript's value truthiness follows the same rules as Python's. The empty string, empty array, zero, and `false` are the only values that are not truthy. As another example, here's a simple countdown:
+
+```py
+counter = 10;
+
+while counter > 0 (
+    say "{}!" % counter;
+    counter = counter - 1;
+);
+
+say "Liftoff!";
+```
+Note that there are currently no `break` or `continue` keywords in MochaScript.
