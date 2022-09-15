@@ -1,4 +1,4 @@
-### Disclaimer
+### Floats or integers?
 In MochaScript, numbers are represented as floats. There is no native integer type. Whole numbers' `repr()` method chops off the '.0' at the end for a nicer string representation.
 
 MochaScript's mathematical expressions look just like any others. Here are the math operators:
@@ -8,8 +8,9 @@ MochaScript's mathematical expressions look just like any others. Here are the m
 - `*`: Multiplication
 - `/`: Division
 - `%`: Modulus
+- `**`: Exponentiation
 
-Currently, MochaScript doesn't have an exponentiation operator, but if I add it it will most likely be `**`, similar to Python and other languages. Here are some examples of MochaScript's math:
+Here are some examples of MochaScript's math:
 
 ```py
 >>> 1 + 1
@@ -22,4 +23,6 @@ Currently, MochaScript doesn't have an exponentiation operator, but if I add it 
 2.5
 >>> 6 % 3
 0
+>>> 2 ** 3
+8
 ```
