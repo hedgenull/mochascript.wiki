@@ -12,7 +12,7 @@ for number in list (
 
 The semicolon on the `say number;` line is unnecessary when that's the only thing in the loop, but for multi-line blocks you'll need them.
 
-The second loop syntax is more concise and looks similar to Python's comprehensions (a feature that I intend to add to MochaScript):
+The second loop syntax is more concise and looks similar to Python's comprehensions (a feature that I soon intend to add to MochaScript):
 
 ```py
 list = [1, 2, 3, 4, 5];
