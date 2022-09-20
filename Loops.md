@@ -42,9 +42,9 @@ counter = 10;
 
 while counter > 0 (
     say "{}!" % counter;
-    counter = counter - 1;
+    counter -= 1;
 );
 
 say "Liftoff!";
 ```
-Note that there are currently no `break` or `continue` keywords in MochaScript.
+Note that there are currently no `break` or `continue` keywords in MochaScript. Also note the `-=`. `-=` is shorthand for 'var = var - decrement', like in many other languages. This applies to both mathematical operators and logical operators (`&&`, `||`).
